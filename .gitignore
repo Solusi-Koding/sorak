@@ -1,0 +1,39 @@
+# Build outputs
+/dist/
+backend/webdist/dist/*
+!backend/webdist/dist/.gitkeep
+
+# Environment & secrets
+.env
+.env.*
+backend/.env
+backend/.env.*
+!backend/.env.example
+*.local
+*.secret
+*.pem
+*.key
+
+# Local database & storage
+*.sqlite
+*.sqlite-*
+*.db
+backend/storage/*.sqlite*
+backend/storage/logs/
+backend/storage/uploads/
+backend/tests/storage/
+
+# Node dependencies & frontend caches
+frontend/node_modules/
+frontend/.svelte-kit/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/settings.json
+
+# Promo assets
+/promo/
+.hallmark/

@@ -1,0 +1,44 @@
+name: Bug report
+description: Report something that does not work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open /event/... ...
+        2. Select seats on map ...
+        3. See error ...
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Area
+      options:
+        - Public landing & events
+        - Virtual waiting room queue
+        - Seat & venue layout selection
+        - Ticket check (/cek-tiket) & gate QR scanner
+        - Admin events, master layouts & finance
+        - PDF export
+        - Setup / build
+        - Other
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: macOS / Ubuntu 24.04, Go 1.27, Node 22
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Remove APP_KEY, passwords, and private customer data first.
